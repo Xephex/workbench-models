@@ -1,0 +1,8 @@
+model: nemotron-3.5-transcribe
+source: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF at revision cbd72f20b96fab06e8106dba70408210fd789794
+license: OpenMDW-1.1 (text in LICENSE)
+attribution: NVIDIA Corporation & Affiliates, NVIDIA-Nemotron-3.5-Transcribe-30B-A4B (https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B)
+changes: workbench (tools/publish_model.py) split each file into 99614720-byte parts named <file>.partNNN; joining the parts in order gives back the original file.
+files:
+  NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-IQ4_NL.gguf  20352805856 bytes  sha256 001bea92194596abe971528cf903efe2970f766ac809e4b46381d8567e2dfa30
+  NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-Encoder-F16.gguf  1670410080 bytes  sha256 98b97e3b591a268229762fed39b7cbb26a322aa89a15f0bbee49d340bbdf6fe1
