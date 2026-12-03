@@ -1,0 +1,7 @@
+model: nemotron-3.5-asr-streaming
+source: https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b at revision ea30d66debe3740a08b573244286791d423d6b3e
+license: OpenMDW-1.1 (text in LICENSE)
+attribution: NVIDIA Corporation & Affiliates, Nemotron 3.5 ASR Streaming 0.6B (https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b)
+changes: workbench (tools/publish_model.py) split each file into 99614720-byte parts named <file>.partNNN; joining the parts in order gives back the original file.
+files:
+  nemotron-3.5-asr-streaming-0.6b.q8_0.gguf  742090464 bytes  sha256 3fc991d3badad7277c11030a7519832cddaf2057aafed6d4b25147e953a070b1
