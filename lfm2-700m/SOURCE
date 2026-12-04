@@ -1,0 +1,7 @@
+model: lfm2-700m
+source: https://huggingface.co/LiquidAI/LFM2-700M-GGUF at revision fd39e80d7a5ac61494ffff577e61bbbfddbd0d02
+license: LFM-1.0 (text in LICENSE)
+attribution: Liquid AI, Inc. (LiquidAI/LFM2-700M-GGUF)
+changes: workbench (tools/publish_model.py) split each file into 99614720-byte parts named <file>.partNNN; joining the parts in order gives back the original file.
+files:
+  LFM2-700M-Q4_K_M.gguf  468624320 bytes  sha256 684e8406dc13321452b3f6aeca432776e2a6a7e1ad6c23f7887b8fe3efbe2efa
