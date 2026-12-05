@@ -1,0 +1,7 @@
+model: lfm2.5-350m
+source: https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF at revision 657e078c94084481950a2d555a941481f715536b
+license: LFM-1.0 (text in LICENSE)
+attribution: Liquid AI, Inc. (LiquidAI/LFM2.5-350M-GGUF)
+changes: workbench (tools/publish_model.py) split each file into 99614720-byte parts named <file>.partNNN; joining the parts in order gives back the original file.
+files:
+  LFM2.5-350M-Q4_K_M.gguf  229312224 bytes  sha256 7e6f72643caafc9a68256686638c4d7916f2cec76d1df478d4c3ddcd95a6aed4
